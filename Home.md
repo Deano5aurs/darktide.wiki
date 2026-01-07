@@ -6,7 +6,7 @@
 
 ***
 
-### ✨ What *is* this wiki for?
+## ✨ What *is* this wiki for?
 
 This wiki is a tool to help the players find their way through the world of Darktide! 
 
