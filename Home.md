@@ -2,7 +2,7 @@
 
  🌷 Darktide is a large project with many mods and a wide world to explore! I hope you use this to help yourself understand the wider world of Darktide and everything it entails. 
 
-*Fabric SOMETHING | Minecraft 1.??.??*
+*Fabric 0.18.4 | Minecraft 1.21.1*
 
 ***
 
